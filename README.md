@@ -67,4 +67,3 @@ Une suite combinant : `Login` + `Parcours produit` + `Checkout`.
 ## Exécution des tests
 
 - Ouvrir Katalon Studio, sélectionner la `Test Suite` souhaitée et lancer l'exécution.
-- Pour intégration CI/CD, exporter le projet ou utiliser la ligne de commande Katalon (selon votre licence et configuration).
