@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description></description>
+   <name>Vérifier les items dans le panier</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>2976c550-32c3-4709-9077-9689c3b0d07a</testCaseGuid>
+</TestCaseEntity>

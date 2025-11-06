@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description></description>
+   <name>Ajout de produits</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>61c68af5-1444-4ebc-a0ff-d8a5e6da19ae</testCaseGuid>
+</TestCaseEntity>

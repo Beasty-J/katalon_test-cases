@@ -1,0 +1,11 @@
+2025-11-06 21:14:30.430 INFO  c.k.k.c.l.logback.LogbackConfigurator    - Logback default configuration initialized from: C:\Users\ujela\.katalon\packages\KS-10.1.0\configuration\org.eclipse.osgi\128\0\.cp\resources\logback\logback-execution.xml
+2025-11-06 21:14:30.446 INFO  c.k.k.c.l.logback.LogbackConfigurator    - Logback custom configuration initialized from: C:\Users\ujela\git\testQA-jennyrama\Include\config\log.properties
+2025-11-06 21:14:31.124 INFO  c.k.katalon.core.main.TestSuiteExecutor  - START Test Suites/Shipping_Test Suite
+2025-11-06 21:14:31.627 INFO  c.k.katalon.core.main.TestSuiteExecutor  - userFullName = Jenny ramamonjisoa
+2025-11-06 21:14:31.663 INFO  c.k.katalon.core.main.TestSuiteExecutor  - projectName = testQA-jennyrama
+2025-11-06 21:14:31.681 INFO  c.k.katalon.core.main.TestSuiteExecutor  - hostName = Jenny - host.docker.internal
+2025-11-06 21:14:31.700 INFO  c.k.katalon.core.main.TestSuiteExecutor  - os = Windows 11 64bit
+2025-11-06 21:14:31.702 INFO  c.k.katalon.core.main.TestSuiteExecutor  - hostAddress = 192.168.1.106
+2025-11-06 21:14:31.714 INFO  c.k.katalon.core.main.TestSuiteExecutor  - katalonVersion = 10.4.0.0
+2025-11-06 21:14:33.908 INFO  c.k.katalon.core.main.TestCaseExecutor   - --------------------
+2025-11-06 21:14:33.909 INFO  c.k.katalon.core.main.TestCaseExecutor   - START Test Cases/Login_Automation/Invalid_user
